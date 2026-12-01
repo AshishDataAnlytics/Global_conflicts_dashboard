@@ -20,4 +20,7 @@
   Compares conflict duration (Duration_Days) by sanctions status, contrasts naval battles with air strikes, and breaks down rainfall (Rainfall_mm) across climate        zones (Polar, Temperate, Arid, Tropical).
 
 * Interactive Slicers:
-  Allows filtering by resource dispute (Land, None, Oil, Water) and terrain (Desert, Forest, Mountain, Plains, Urban).   
+  Allows filtering by resource dispute (Land, None, Oil, Water) and terrain (Desert, Forest, Mountain, Plains, Urban).
+
+
+  Example of dashboard : (https://github.com/AshishDataAnlytics/Global_conflicts_dashboard/blob/main/global_conflicts.png)
